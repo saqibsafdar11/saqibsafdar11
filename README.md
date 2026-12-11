@@ -1,19 +1,19 @@
 ![](https://github.com/saqibsafdar11/saqibsafdar11/blob/main/header.JPG?raw=true)
 # Saqib Safdar
-### Data Science Training Specialist | London School of Economics
+### AI & Digital Skills Lead | Technical Mentor – Senior Team Lead | Data Scientist & Educator | MSc AI Candidate, University of Leeds
 
-### Hi there 👋 Welcome to my GitHub profile! 
+### Hi there 👋 Welcome to my GitHub profile!
 
-I'm a Data Science Training Specialist at the London School of Economics and Political Science (LSE). I specialise in tools such as Python, Tableau, SQL and R. I have a background in EdTech implementation, digital transformation and mainly post-16 mathematics teaching.
+I'm the **AI and Digital Skills Lead** at **London Academy of Excellence Tottenham (LAET)** (Aug 2025 – Present), leading AI and digital strategy, responsible AI governance, automated BigQuery/Cloud Run student data pipelines, and staff and student AI literacy. Alongside this, I'm a **Technical Mentor – Senior Team Lead** at **Turing College** (Jan 2026 – Present), mentoring and reviewing Level 3 and Level 4 data apprentices across SQL, Python, Tableau, Looker, BigQuery, Power BI, and R. Previously, I served as Data Science Training Specialist and AI Literacies Lead at the **London School of Economics and Political Science (LSE)** (Jun 2023 – Aug 2026), building on a background in EdTech leadership, digital transformation, and post-16 mathematics teaching.
 
-- 🔭 I have completed a Professional Certificate in Machine Learning and Artificial Intelligence at Imperial College Business School
-- 🔭 I have a post-graduate diploma from the University of Edinburgh in Digital Education
-- 🌱 I’m studying AI - MSc (part-time) at the University of Leeds
-- 📫 How to reach me: [You can find me on Linkedin](https://www.linkedin.com/in/saqib-safdar/) or email me at s.safdar@lse.ac.uk.
-- 😄 Pronouns: He/Him.
-- ⚡ Fun fact: I enjoy road cycling. You can find me on Strava [here](https://www.strava.com/athletes/9438505). 
--  Details of my EdTech work can be found at [www.saqibsafdar.com](https://www.saqibsafdar.com/).
--  Teaching material and resources at LSE [https://padlet.com/digitalskillslab/DSL](https://padlet.com/digitalskillslab/DSL)
+- 🌱 Studying **MSc Artificial Intelligence** (part-time) at the University of Leeds — all nine taught modules completed; dissertation in progress
+- 🔭 Completed a **Professional Certificate in Machine Learning and Artificial Intelligence** at Imperial College Business School
+- 🔭 Hold a **Postgraduate Certificate in Digital Education** from the University of Edinburgh
+- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/saqib-safdar/) or email [saqib.safdar@gmail.com](mailto:saqib.safdar@gmail.com)
+- 😄 Pronouns: He/Him
+- ⚡ Fun fact: I enjoy road cycling — find me on [Strava](https://www.strava.com/athletes/9438505)
+- 🌐 Portfolio & CV: [www.saqibsafdar.com](https://www.saqibsafdar.com/)
+- 📚 Previous LSE Digital Skills Lab teaching resources: [padlet.com/digitalskillslab/DSL](https://padlet.com/digitalskillslab/DSL)
 
   
 [![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=saqibsafdar11&theme=light)](https://github.com/saqibsafdar11)
@@ -93,7 +93,7 @@ Algorithms shares a design notebook and module overview; Ethics links to publish
 ![](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue) ![](https://img.shields.io/badge/Colab-F9AB00?style=for-the-badge&logo=googlecolab&color=525252) ![](https://img.shields.io/badge/PyCharm-000000.svg?&style=for-the-badge&logo=PyCharm&logoColor=white) ![](https://img.shields.io/badge/VSCode-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
 
 ## Skills
-![](https://img.shields.io/badge/Numpy-777BB4?style=for-the-badge&logo=numpy&logoColor=white) ![](https://img.shields.io/badge/Pandas-2C2D72?style=for-the-badge&logo=pandas&logoColor=white) ![](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue) ![](https://img.shields.io/badge/scikit_learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white) ![](https://img.shields.io/badge/SciPy-654FF0?style=for-the-badge&logo=SciPy&logoColor=white)  ![](https://img.shields.io/badge/Jupyter-F37626.svg?&style=for-the-badge&logo=Jupyter&logoColor=white) ![](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white) ![](https://img.shields.io/badge/Keras-FF0000?style=for-the-badge&logo=keras&logoColor=white) ![](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)  ![](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white) ![](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=Tableau&logoColor=white) ![](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![](https://img.shields.io/badge/Numpy-777BB4?style=for-the-badge&logo=numpy&logoColor=white) ![](https://img.shields.io/badge/Pandas-2C2D72?style=for-the-badge&logo=pandas&logoColor=white) ![](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue) ![](https://img.shields.io/badge/scikit_learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white) ![](https://img.shields.io/badge/SciPy-654FF0?style=for-the-badge&logo=SciPy&logoColor=white)  ![](https://img.shields.io/badge/Jupyter-F37626.svg?&style=for-the-badge&logo=Jupyter&logoColor=white) ![](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white) ![](https://img.shields.io/badge/Keras-FF0000?style=for-the-badge&logo=keras&logoColor=white) ![](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)  ![](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white) ![](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=Tableau&logoColor=white) ![](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) ![](https://img.shields.io/badge/BigQuery-4285F4?style=for-the-badge&logo=googlebigquery&logoColor=white) ![](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white) ![](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![](https://img.shields.io/badge/Looker-4285F4?style=for-the-badge&logo=looker&logoColor=white) ![](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white) ![](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 
 <!---(https://img.shields.io/badge/Plotly-239120?style=for-the-badge&logo=plotly&logoColor=white) 
 (	https://img.shields.io/badge/Astro-0C1222?style=for-the-badge&logo=astro&logoColor=FDFDFE) ![](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://github.com/saqibsafdar11)--->
